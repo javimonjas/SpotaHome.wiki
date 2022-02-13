@@ -70,6 +70,7 @@ Revenue 95%
 | Treatment Group | 349.91 | 352.12 |354.33|
 
 ## 8.- Finally, determine what was the percentage increase of the fees in treatment group. It is a reliable determination?
+* The treatment group increased its fees by 77%, this increase is out of all logical business margins, but in this data its works ;)
 
 
 
